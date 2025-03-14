@@ -12,7 +12,7 @@ Learnify es una plataforma de cursos en línea que permite a los instructores cr
 - **Gestión de perfil**: Como usuario, quiero poder actualizar mi perfil con mi nombre, foto y descripción.
 - **Roles de usuario**: Como administrador, quiero que los usuarios tengan roles (estudiante o instructor) para definir sus permisos.
 
-### **2-2. Gestión de Cursos**
+### **2.2. Gestión de Cursos**
 - **Creación de cursos**: Como instructor, quiero poder crear cursos con título, descripción, precio y categoría.
 - **Carga de contenido**: Como instructor, quiero subir videos, archivos PDF y otros recursos para los módulos de mi curso.
 - **Administración de cursos**: Como instructor, quiero editar, eliminar o actualizar mi curso para mejorar su contenido.
@@ -84,7 +84,5 @@ Learnify es una plataforma de cursos en línea que permite a los instructores cr
 - Dashboard para instructores (estadísticas de ventas, estudiantes inscritos).  
 - Dashboard para administradores (total de cursos, ventas y usuarios).  
 - Definir comisiones y procesar pagos a instructores.  
-
----
 
 ---
