@@ -57,26 +57,20 @@ urlpatterns = [
 ```
 
 ---
-
-## 📌 4. Reglas para Frontend (React con TypeScript)
+## 📌 4. Reglas para Frontend (React con JavaScript)
 - **Usar hooks en lugar de clases**.  
 - **Los componentes deben estar en carpetas separadas (`components/`)**.  
-- **Todos los archivos de componentes deben llevar `.tsx` en lugar de `.jsx`**.  
+- **Todos los archivos de componentes deben llevar `.jsx` en lugar de `.tsx`**.  
 - **Las peticiones a la API deben estar centralizadas en `services/`**.  
-- **Evitar el uso de `any`, usar interfaces o tipos explícitos**.  
+- **Evitar el uso de tipos dinámicos, usar estructuras de datos claras**.  
 
 ### ✅ **Ejemplo Correcto**
-```tsx
+```jsx
 import { useEffect, useState } from "react";
 import { getCourses } from "../services/courses";
 
-type Course = {
-  id: number;
-  title: string;
-};
-
-const CourseList: React.FC = () => {
-    const [courses, setCourses] = useState<Course[]>([]);
+const CourseList = () => {
+    const [courses, setCourses] = useState([]);
 
     useEffect(() => {
         getCourses().then(setCourses);
@@ -93,7 +87,6 @@ const CourseList: React.FC = () => {
 
 export default CourseList;
 ```
-
 ---
 
 ## 📌 5. Buenas Prácticas Generales
