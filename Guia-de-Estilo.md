@@ -3,7 +3,9 @@
 - **Frontend:** React (TypeScript) con `camelCase`
 
 ---
-
+# Modelo del producto
+https://www.figma.com/design/KXRVd3h3yKCOpUBA1pfpZz/Untitled?node-id=0-1&t=txF2FbGlMEwvL6HO-1
+---
 ## 1. Python (Django)
 ### 📌 Reglas Generales
 - Seguir el estándar **PEP 8**, pero usando `camelCase` en lugar de `snake_case`.
