@@ -48,7 +48,14 @@
 
 ###  Diagramas
 
-*(Incluir diagramas actualizados en esta sección)*
+DIAGRAMA DE CLASES
+![image](https://github.com/user-attachments/assets/1b2fbd0e-2316-477f-8e73-4fc7c38d61d7)
+
+ENTIDAD RELACION BASE DE DATOS
+![image](https://github.com/user-attachments/assets/cbb46d4a-f795-4e24-86a3-900fb951ef9e)
+
+ARQUITECTURA 
+![image](https://github.com/user-attachments/assets/990bdbb2-e1d5-47ca-b9e3-8c340ddda58f)
 
 ---
 
