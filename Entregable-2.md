@@ -73,6 +73,6 @@
 ##  Despliegue de la Aplicación
 
 * Utilizar **Docker** para el despliegue en **Google Cloud Platform (GCP)**.
-* **Deploy:** [[Learnify Deploy](https://learnify-deploy.vercel.app/)](https://learnify-deploy.vercel.app/)
+* **Deploy:** (https://learnify-deploy.vercel.app/)](https://learnify-deploy.vercel.app/)
 
 ---
