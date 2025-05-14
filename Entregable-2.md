@@ -1,60 +1,78 @@
+---
 
 #  Entregable #2 – Arquitectura MVC + Servicios + DI + Docker
 
-###  Instrucciones para el Arquitecto de Usabilidad
+---
 
-* Verificar que todo el sistema cumpla con buenos estándares de usabilidad.
+##  Aspectos a Tener en Cuenta
 
+###  Estructura Visual Coherente
 
-####  Aspectos a tener en cuenta:
-
-* Mantener una **estructura visual coherente** en todas las vistas (colores, fondos, tipos de letra).
+* Mantener coherencia en **colores, fondos, tipos de letra** y la estructura visual en todas las vistas.
 
 ![image](https://github.com/user-attachments/assets/d5da6024-3895-4de7-a591-b96588208ab8)
 ![image](https://github.com/user-attachments/assets/9214fd23-5e92-4a53-9621-df43297e22e0)
 ![image](https://github.com/user-attachments/assets/bf4fb8a8-b36a-4408-aab2-905cf92ad815)
 ![image](https://github.com/user-attachments/assets/4fa97066-147c-4d9c-ae2c-81194e25d6e7)
 
-* Formularios bien diseñados con estructura lógica.
+---
+
+###  Formularios Bien Diseñados
+
+* Formularios con **estructura lógica y clara**.
+
 ![image](https://github.com/user-attachments/assets/1d05e7e6-3e93-4d37-a940-c2eacce0a8e3)
 
-* Evitar que los formularios se vacíen al encontrar errores.
-![image](https://github.com/user-attachments/assets/2213b162-f13b-4a91-9b28-2a9ee765636f)
-Al no rellenar partes del formulario no se envia pero los datos persisten
+---
 
-* Botones de fácil acceso (menú principal, menús laterales, pie de página).
+###  Evitar Pérdida de Datos en Formularios
+
+* Al encontrar errores, los datos **deben persistir**.
+
+![image](https://github.com/user-attachments/assets/2213b162-f13b-4a91-9b28-2a9ee765636f)
+*Ejemplo: Al no rellenar campos obligatorios, no se envía el formulario pero los datos ingresados se conservan.*
+
+---
+
+###  Botones de Fácil Acceso
+
+* Menú principal, menús laterales y pie de página bien accesibles.
+
 ![image](https://github.com/user-attachments/assets/8be41c54-ebc1-4229-9466-07e42d573394)
 ![image](https://github.com/user-attachments/assets/96354778-8d1c-4f7a-b1b1-ec3076ccacdb)
 ![image](https://github.com/user-attachments/assets/74de2005-f3c2-4f68-acf0-34257f52eaa9)
 
 ---
 
-###  Instrucciones Globales (Entregable #2)
-Diagramas
+##  Instrucciones Globales (Entregable #2)
+
+###  Diagramas
+
+*(Incluir diagramas actualizados en esta sección)*
+
 ---
 
-###  Requisitos del Sistema
+##  Requisitos del Sistema
 
-* Implementación en **dos idiomas** (usar `LANG`, sin textos quemados en controladores o vistas).
+* Implementación en **dos idiomas** (utilizar `LANG`, sin textos quemados en controladores o vistas).
+
 ![image](https://github.com/user-attachments/assets/51cf3e93-7a9f-4ff1-9ece-5aaa2babe975)
 
+* Implementar **dos pruebas unitarias** simples (Django ya las soporta de forma nativa).
 
-* Implementar **dos pruebas unitarias** simples (Django ya lo soporta).
-* Crear un **servicio web** que provea información en formato JSON:
-
-
-
----
-###  Inversión de Dependencias (DI)
-
-
+* Crear un **servicio web** que provea información en formato JSON.
 
 ---
 
-###  Despliegue de la Aplicación
+##  Inversión de Dependencias (DI)
+
+*(Agregar descripción de las interfaces y clases concretas utilizadas)*
+
+---
+
+##  Despliegue de la Aplicación
 
 * Utilizar **Docker** para el despliegue en **Google Cloud Platform (GCP)**.
-deploy: https://learnify-deploy.vercel.app/
+* **Deploy:** [[Learnify Deploy](https://learnify-deploy.vercel.app/)](https://learnify-deploy.vercel.app/)
 
 ---
-
