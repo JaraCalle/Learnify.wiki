@@ -2,6 +2,7 @@
 
 #  Entregable #2 – Arquitectura MVC + Servicios + DI + Docker
 
+A continuación, se presentan evidencias generales del proyecto. Para mayor detalle, se puede consultar el código fuente, y la aplicación ya se encuentra desplegada.
 ---
 
 ##  Aspectos a Tener en Cuenta
