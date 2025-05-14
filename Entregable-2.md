@@ -64,6 +64,8 @@ ARQUITECTURA
 * Implementación en **dos idiomas** (utilizar `LANG`, sin textos quemados en controladores o vistas).
 
 ![image](https://github.com/user-attachments/assets/51cf3e93-7a9f-4ff1-9ece-5aaa2babe975)
+![Untitled](https://github.com/user-attachments/assets/227677bb-f161-4620-bf5f-93f1665e4dd4)
+
 
 * Implementar **dos pruebas unitarias** simples (Django ya las soporta de forma nativa).
 
